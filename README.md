@@ -22,3 +22,7 @@ NovaAi Assistant is a Python-based desktop AI assistant with a modern UI and voi
 pip install -r requirements.txt
 python nova_app.py
 
+
+Author
+
+Akash Kumar 
