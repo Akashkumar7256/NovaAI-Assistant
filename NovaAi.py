@@ -11,7 +11,7 @@ from io import BytesIO
 import logging
 from datetime import datetime
 
-OPENAI_API_KEY =""
+OPENAI_API_KEY ="enter_your_API_here"
 MODEL_NAME = "gpt-4o-mini"
 
 client = OpenAI(api_key=OPENAI_API_KEY)
